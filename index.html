@@ -15,7 +15,7 @@
         <span class="bg-blue-600/30 text-blue-400 text-xs px-3 py-1 rounded-full border border-blue-500/30">Freelance Industrial Developer</span>
         <h1 class="text-3xl sm:text-5xl font-bold mt-4 mb-4">รับพัฒนา PC-Based Software & Industrial Dashboard</h1>
         <p class="text-slate-400 text-lg max-w-2xl mx-auto">
-            เชี่ยวชาญการเชื่อมต่อฮาร์ดแวร์ Advantech (ADAM Series / DAQ Card), PLC, Modbus RTU/TCP และระบบ Real-time Data Logger สำหรับโรงงานอุตสาหกรรม
+            เชี่ยวชาญการเชื่อมต่อฮาร์ดแวร์ Advantech (ADAM Series / DAQ Card), Digital I/O, Modbus RTU/TCP และระบบ Real-time Data Logger Raspberry pi,arduino  สำหรับโรงงานอุตสาหกรรม
         </p>
         <div class="mt-8 flex justify-center gap-4">
             <a href="#contact" class="bg-blue-600 hover:bg-blue-500 px-6 py-3 rounded-lg font-medium transition">ติดต่อสอบถาม / ขอใบเสนอราคา</a>
@@ -29,32 +29,34 @@
         <div class="grid md:grid-cols-3 gap-6">
             <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
                 <h3 class="text-lg font-semibold text-blue-400 mb-2">PC-Based Application</h3>
-                <p class="text-sm text-slate-400">พัฒนาโปรแกรมควบคุมบน Windows ด้วย C# .NET / Python พร้อมหน้าจอ GUI สวยงาม ใช้งานง่าย</p>
-            </div>
-            <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
-                <h3 class="text-lg font-semibold text-blue-400 mb-2">Advantech & I/O Integration</h3>
-                <p class="text-sm text-slate-400">เชื่อมต่อและอ่านค่า I/O, เซนเซอร์, ADAM Module (RS-485 / Modbus TCP) มีระบบ Auto-Reconnect</p>
+                <p class="text-sm text-slate-400">พัฒนาโปรแกรมควบคุมบน Windows หรือ Linux ด้วย Node js / Python พร้อมหน้าจอ GUI สวยงาม ใช้งานง่ายรับเขียน PC-Based Software ควบคุมเครื่องจักร นับชิ้นงาน คัดแยกชื้นงาน OK NG MACHINE VISION เช่น ตระกูล Advantech</p>
             </div>
             <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
                 <h3 class="text-lg font-semibold text-blue-400 mb-2">Data Logger & Dashboard</h3>
-                <p class="text-sm text-slate-400">บันทึกข้อมูลย้อนหลังลง Database, แจ้งเตือน Alarm, แสดงผลกราฟ Real-time และ Export รายงานเป็น Excel/PDF</p>
+                <p class="text-sm text-slate-400">พัฒนาโปรแกรมติดต่อหน้าจอผู้ใช้งาน (GUI / Dashboard) แสดงสถานะเครื่องจักร (Running, Stop, Alarm) และค่าพารามิเตอร์แบบ Real-time
+
+ทำระบบแสดงกราฟแนวโน้ม (Trend Charts) ย้อนหลัง เก็บข้อมูลลง Database หรือ cloud ระบบ IOT MQTT </p>
+            </div>
+            <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+                <h3 class="text-lg font-semibold text-blue-400 mb-2">รับเขียน Software ทั่วไป</h3>
+                <p class="text-sm text-slate-400">ระบบ Documemt control ระบบงานบัญชี ระบบสต็อกสินค้า รับเขียนโปรแกรมเชื่อมข้อมูลและวิเคราะห์ข้อมูล</p>
             </div>
         </div>
     </section>
 
     <!-- Projects Demo -->
     <section id="projects" class="max-w-4xl mx-auto py-12 px-4">
-        <h2 class="text-2xl font-bold mb-6 text-center border-b border-slate-800 pb-3">ตัวอย่างงานระบบจำลอง</h2>
+        <h2 class="text-2xl font-bold mb-6 text-center border-b border-slate-800 pb-3">ตัวอย่างผลงานและระบบจำลอง</h2>
         <div class="grid md:grid-cols-2 gap-6">
             <div class="bg-slate-800 p-5 rounded-xl border border-slate-700">
                 <div class="h-48 bg-slate-700 rounded-lg flex items-center justify-center text-slate-500 mb-4">[รูปตัวอย่างหน้าจอ Dashboard]</div>
-                <h3 class="text-lg font-bold">ระบบ Real-time Production Dashboard</h3>
-                <p class="text-sm text-slate-400 mt-1">รับ Digital Input จาก Advantech ADAM-6050 เพื่อนับชิ้นงาน คำนวณ Downtime และสถานะเครื่องจักร</p>
+                <h3 class="text-lg font-bold">ระบบ Real-time Dashboard</h3>
+                <p class="text-sm text-slate-400 mt-1">รับค่าจาก PLC ด้วย Node-red ผ่าน MOSBUS TCP Protocol นำมาทำ Dashboard แบบ real-Time เก็บข้อมูลบน Cloud หรือ stand alone ราคาค่าบริการ 3500-5000 ต่อ 1 IP PLC</p>
             </div>
             <div class="bg-slate-800 p-5 rounded-xl border border-slate-700">
                 <div class="h-48 bg-slate-700 rounded-lg flex items-center justify-center text-slate-500 mb-4">[รูปตัวอย่างหน้าจอกราฟ Data Logger]</div>
                 <h3 class="text-lg font-bold">ระบบ Temperature & Pressure Logger</h3>
-                <p class="text-sm text-slate-400 mt-1">อ่านค่า Analog 8 Channels ผ่าน Modbus RTU บันทึกลง SQLite พร้อมระบบแจ้งเตือน Alarm</p>
+                <p class="text-sm text-slate-400 mt-1">อ่านค่าด้วยอุปกรณ์ Raspberry pi พร้อม Dashboard แบบ Real-time และส่งข้่อมูลไปเก็บใน SLQ SERVER หรือ PostgreSQL ค่าบริการ 3000-4000 บาท ต่อ 1 end device</p>
             </div>
         </div>
     </section>
@@ -62,10 +64,10 @@
     <!-- Contact Section -->
     <section id="contact" class="max-w-4xl mx-auto py-12 px-4 text-center">
         <div class="bg-blue-900/20 border border-blue-500/30 p-8 rounded-2xl">
-            <h2 class="text-2xl font-bold mb-2">สนใจปรึกษาหรือประเมินราคาโปรเจกต์</h2>
+            <h2 class="text-2xl font-bold mb-2">สนใจปรึกษาหรือประเมินราคาโปรเจกต์ ราคามิตรภาพ</h2>
             <p class="text-slate-300 text-sm mb-6">ยินดีให้คำปรึกษาทั้งงานพัฒนาใหม่ ปรับปรุงระบบเดิม หรืองาน Sub-contract</p>
             <div class="flex flex-col sm:flex-row justify-center gap-4 text-sm font-semibold">
-                <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700">📞 โทร: 081-122-1943</div>
+                <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700">📞 โทร: 081-122-1943 (ป๋อง)</div>
                 <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700">💬 LINE ID: p.tanakron</div>
                 
             </div>
