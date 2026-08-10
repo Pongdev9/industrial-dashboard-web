@@ -44,40 +44,48 @@
         </div>
     </section>
 
-    <!-- Projects Demo -->
-<section id="projects" class="max-w-4xl mx-auto py-12 px-4">
-        <h2 class="text-2xl font-bold mb-6 text-center border-b border-slate-800 pb-3">Package & System Solutions</h2>
-        <div class="grid md:grid-cols-2 gap-6">
-            
-            <!-- ผลงานชิ้นที่ 1 -->
-            <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex flex-col">
-                <!-- ส่วนรูปภาพที่แก้ไขใหม่ -->
-                <img 
-                    src="2.jpg" 
-                    alt="ตัวอย่างหน้าจอ Real-time Dashboard" 
-                    class="h-48 w-full object-cover rounded-lg mb-4"
-                >
-                <!-- ปรับ class w-full เพื่อให้รูปเต็มความกว้าง, object-cover เพื่อไม่ให้รูปเบี้ยว -->
-                
-                <h3 class="text-lg font-bold">ระบบ Real-time Dashboard</h3>
-                <p class="text-sm text-slate-400 mt-1 flex-grow">รับค่าจาก PLC ด้วย Node-red ผ่าน MOSBUS TCP Protocol นำมาทำ Dashboard แบบ real-Time เก็บข้อมูลบน Cloud หรือ stand alone ราคาค่าบริการ 3500-5000 ต่อ 1 IP PLC</p>
-            </div>
-
-            <!-- ผลงานชิ้นที่ 2 -->
-            <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex flex-col">
-                <!-- ส่วนรูปภาพที่แก้ไขใหม่ -->
-                <img 
-                    src="1.jpg" 
-                    alt="ตัวอย่างหน้าจอกราฟ Data Logger" 
-                    class="h-48 w-full object-cover rounded-lg mb-4"
-                >
-                
-                <h3 class="text-lg font-bold">ระบบ Temperature & Pressure Logger</h3>
-                <p class="text-sm text-slate-400 mt-1 flex-grow">อ่านค่าด้วยอุปกรณ์ Raspberry pi พร้อม Dashboard แบบ Real-time และส่งข้่อมูลไปเก็บใน SLQ SERVER หรือ PostgreSQL ค่าบริการ 3000-4000 บาท ต่อ 1 end device</p>
-            </div>
-
+ <!-- Projects Demo -->
+<section id="projects" class="max-w-6xl mx-auto py-12 px-4">
+    <h2 class="text-2xl font-bold mb-6 text-center border-b border-slate-800 pb-3">Package & System Solutions</h2>
+    
+    <!-- ปรับเป็น 3 คอลัมน์ในหน้าจอขนาดใหญ่ (lg:grid-cols-3) -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- ผลงานชิ้นที่ 1 -->
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex flex-col">
+            <img 
+                src="2.jpg" 
+                alt="ตัวอย่างหน้าจอ Real-time Dashboard" 
+                class="h-44 w-full object-cover rounded-lg mb-4"
+            >
+            <h3 class="text-lg font-bold">ระบบ Real-time Dashboard</h3>
+            <p class="text-sm text-slate-400 mt-2 flex-grow">รับค่าจาก PLC ด้วย Node-RED ผ่าน Modbus TCP Protocol นำมาทำ Dashboard แบบ Real-time เก็บข้อมูลบน Cloud หรือ Stand-alone ราคาค่าบริการ 3,500 - 5,000 บาท ต่อ 1 IP PLC</p>
         </div>
-    </section>
+
+        <!-- ผลงานชิ้นที่ 2 -->
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex flex-col">
+            <img 
+                src="1.jpg" 
+                alt="ตัวอย่างหน้าจอกราฟ Data Logger" 
+                class="h-44 w-full object-cover rounded-lg mb-4"
+            >
+            <h3 class="text-lg font-bold">ระบบ Temperature & Pressure Logger</h3>
+            <p class="text-sm text-slate-400 mt-2 flex-grow">อ่านค่าด้วยอุปกรณ์ Raspberry Pi พร้อม Dashboard แบบ Real-time และส่งข้อมูลไปเก็บใน SQL Server หรือ PostgreSQL ค่าบริการ 3,000 - 4,000 บาท ต่อ 1 End Device</p>
+        </div>
+
+        <!-- ผลงานชิ้นที่ 3 -->
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex flex-col">
+            <img 
+                src="9.jpg" 
+                alt="โปรแกรมควบคุมเครื่องจักรผ่าน Web Application" 
+                class="h-44 w-full object-cover rounded-lg mb-4"
+            >
+            <h3 class="text-lg font-bold">ระบบควบคุมเครื่องจักรผ่าน Web Application</h3>
+            <p class="text-sm text-slate-400 mt-2 flex-grow">พัฒนาหน้าจอสั่งการเครื่องจักร (Web HMI) ด้วย Node.js เชื่อมต่อ Modbus RTU/TCP แบบ Two-way Control ควบคุมและดูสถานะ Real-time ค่าบริการเริ่มต้น 5000บาท ต่อ 1 Station/เครื่อง</p>
+        </div>
+
+    </div>
+</section>
 
     <!-- Contact Section -->
     <section id="contact" class="max-w-4xl mx-auto py-12 px-4 text-center">
